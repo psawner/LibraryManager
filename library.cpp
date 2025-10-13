@@ -324,5 +324,4 @@ int main(){
     new_library.issueBook("ram","reader",0);
 
     new_library.displayUser(new_user);
-
 }
