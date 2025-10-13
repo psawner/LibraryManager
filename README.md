@@ -1,4 +1,4 @@
-# Book Management System
+# Library Management System
 
 A simple yet feature-rich **C++ Book Management System** designed to simulate how a library manages books and users.  
 The system supports both **admin** and **reader** roles, allowing secure book issuance, return, addition, and removal.

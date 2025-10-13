@@ -228,13 +228,7 @@ class Library{
     }
 
     void displayBooks(){
-        // for(int i=0;i<v.size();i++){
-        //     cout<<"bookId: "<<v[i].bookId<<endl;
-        //     cout<<"title: "<<v[i].title<<endl;
-        //     cout<<"author: "<<v[i].author<<endl;
-        //     cout<<"available: "<<v[i].available_status<<endl;
-        //     cout<<endl;
-        // }
+
         cout << "--------------------------------------------------------------------------\n";
         cout << left << setw(10) << "bookId"
             << setw(25) << "title"
@@ -259,17 +253,6 @@ class Library{
 
     void displayUser(user currentUser){
         if(toLowerCase(currentUser.role) == toLowerCase("admin")){
-            // for(int i=0;i<ur.size();i++){
-            //     cout<<"userId: "<<ur[i].userId<<endl;
-            //     cout<<"userName: "<<ur[i].userName<<endl;
-            //     cout<<"role: "<<ur[i].role<<endl;
-            //     cout<<"status: "<<ur[i].status<<endl;
-            //     cout<<"List_of_books: ";
-            //     for(int k=0;k<ur[i].List_of_books.size();k++){
-            //         cout<<ur[i].List_of_books[k]<<" ";
-            //     }cout<<endl;
-            //     cout<<endl;
-            // }
 
             cout << "-----------------------------------------------------------------------------\n";
             cout << left << setw(10) << "userId"
